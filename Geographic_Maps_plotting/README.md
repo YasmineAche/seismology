@@ -4,6 +4,8 @@ Python project for generating a high-resolution geographic map of the Algerian a
 
 The script combines station information from Excel spreadsheets with a 69-wilaya Algerian administrative boundary shapefile and produces a publication-ready PNG map containing the station network, administrative boundaries, geographic annotations, legend, scale bar, logo, and a world-map inset locating Algeria.
 
+![Carte du réseau accélérographique algérien](my%20map.png)
+
 ## Overview
 
 The main program is `main.py`.
