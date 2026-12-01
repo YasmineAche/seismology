@@ -67,11 +67,11 @@ The workflow is:
 
 ```mermaid
 flowchart TD
-    A[stations_type_A.xlsx & stations_type_B.xlsx] --> B[Pandas DataFrames]
-    S[Shapefiles_69_wilayas_cleaned] --> G[GeoPandas GeoDataFrame]
-    B --> C[Initialization Map PyGMT (Coastlines / water / land, National borders, Wilaya boundaries, Wilaya names, Geographic annotations, Station A and B, Legend, Scale bar, Version/date, Logo, World-map inset)]
+    A["stations_type_A.xlsx & stations_type_B.xlsx"] --> B["Pandas DataFrames"]
+    S["Shapefiles_69_wilayas_cleaned"] --> G["GeoPandas GeoDataFrame"]
+    B --> C["<b>PyGMT Map Initialization</b><br/>• Coastlines, water & land<br/>• National & Wilaya boundaries<br/>• Wilaya names & geographic annotations<br/>• Stations A & B + Legend<br/>• Scale bar, version/date, logo & world inset"]
     G --> C
-    C --> H[Export PNG 600 DPI : my_map.png]
+    C --> H["Export PNG (600 DPI): my_map.png"]
 ```
 
 ### `stations_type_A.xlsx`
