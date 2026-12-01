@@ -65,6 +65,18 @@ The main Python script responsible for the complete map-generation workflow.
 
 The workflow is:
 
+```mermaid
+flowchart TD
+    A[stations_type_A.xlsx & B.xlsx] --> B[Pandas DataFrames]
+    S[Shapefiles_69_wilayas_cleaned] --> G[GeoPandas GeoDataFrame]
+    B --> C[Initialisation Carte PyGMT]
+    G --> C
+    C --> D[Fond de carte, frontières & 69 wilayas]
+    C --> E[Stations A & B + Légende + Échelle]
+    C --> F[Encart carte du monde & Logo]
+    D & E & F --> H[Export PNG 600 DPI : my map.png]
+```
+
 ```text
 Excel station data
         │
@@ -97,13 +109,13 @@ Contains the coordinates and basic information for Type A stations.
 
 Expected columns:
 
-| Column | Description |
-|---|---|
-| `Type` | Station type |
-| `ID` | Station identifier |
+| Column   | Description                         |
+| -------- | ----------------------------------- |
+| `Type`   | Station type                        |
+| `ID`     | Station identifier                  |
 | `Wilaya` | Wilaya where the station is located |
-| `LAT` | Latitude in decimal degrees |
-| `LONG` | Longitude in decimal degrees |
+| `LAT`    | Latitude in decimal degrees         |
+| `LONG`   | Longitude in decimal degrees        |
 
 ### `stations_type_B.xlsx`
 
@@ -111,13 +123,13 @@ Contains the same type of information for Type B stations.
 
 Expected columns:
 
-| Column | Description |
-|---|---|
-| `Type` | Station type |
-| `ID` | Station identifier |
+| Column   | Description                         |
+| -------- | ----------------------------------- |
+| `Type`   | Station type                        |
+| `ID`     | Station identifier                  |
 | `Wilaya` | Wilaya where the station is located |
-| `LAT` | Latitude in decimal degrees |
-| `LONG` | Longitude in decimal degrees |
+| `LAT`    | Latitude in decimal degrees         |
+| `LONG`   | Longitude in decimal degrees        |
 
 ### `Shapefiles_69_wilayas_cleaned/`
 
