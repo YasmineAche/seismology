@@ -67,40 +67,11 @@ The workflow is:
 
 ```mermaid
 flowchart TD
-    A[stations_type_A.xlsx & B.xlsx] --> B[Pandas DataFrames]
+    A[stations_type_A.xlsx & stations_type_B.xlsx] --> B[Pandas DataFrames]
     S[Shapefiles_69_wilayas_cleaned] --> G[GeoPandas GeoDataFrame]
-    B --> C[Initialisation Carte PyGMT]
+    B --> C[Initialization Map PyGMT (Coastlines / water / land, National borders, Wilaya boundaries, Wilaya names, Geographic annotations, Station A and B, Legend, Scale bar, Version/date, Logo, World-map inset)]
     G --> C
-    C --> D[Fond de carte, frontières & 69 wilayas]
-    C --> E[Stations A & B + Légende + Échelle]
-    C --> F[Encart carte du monde & Logo]
-    D & E & F --> H[Export PNG 600 DPI : my map.png]
-```
-
-```text
-Excel station data
-        │
-        ▼
-Pandas DataFrames
-        │
-        ▼
-PyGMT map initialization
-        │
-        ├── Coastlines / water / land
-        ├── National borders
-        ├── Wilaya boundaries
-        ├── Wilaya names
-        ├── Geographic annotations
-        ├── Station A
-        ├── Station B
-        ├── Legend
-        ├── Scale bar
-        ├── Version/date
-        ├── Logo
-        └── World-map inset
-        │
-        ▼
-High-resolution PNG
+    C --> H[Export PNG 600 DPI : my_map.png]
 ```
 
 ### `stations_type_A.xlsx`
