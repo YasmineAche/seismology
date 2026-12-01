@@ -3,7 +3,7 @@
   "stations_type_a": "stations_type_A.xlsx",
   "stations_type_b": "stations_type_B.xlsx",
   "logo": "logo.png",
-  "output": "my_map.png",
+  "output": "my map.png",
 
   "map_region": {
     "xmin": -2.6,
